@@ -1,0 +1,12 @@
+receptor = NAT10_receptor.pdbqt
+ligand = Remodelin.pdbqt
+center_x = -0.391
+center_y = -12.644
+center_z = -15.684
+size_x = 20
+size_y = 20
+size_z = 20
+exhaustiveness = 16
+num_modes = 10
+seed = 42
+out = NAT10_Remodelin_out.pdbqt
