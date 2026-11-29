@@ -1,0 +1,6 @@
+Compound,PubChem_CID,Formula,MW,WLOGP,TPSA,HBD,HBA,RotBonds,Fsp3,QED,Lipinski_Viol,Veber_Pass,GI_Abs_Est,BBB_Est,PAINS_Alert,Brenk_Alert,SMILES
+Avicenol B,10704532,C14H12O3,228.25,3.6,31.6,0,3,2,0.14,0.671,0,True,High,Yes,Clean (0),Clean (0),COC1=C2C=COC2=C(C3=CC=CC=C31)OC
+Avicenol C,44423356,C17H20O4,288.34,2.93,47.92,1,4,3,0.41,0.943,0,True,High,Yes,Clean (0),Clean (0),CC(C)(C1CC2=C(C3=CC=CC=C3C(=C2O1)OC)OC)O
+Avicequinone B,79740,C12H6O3,198.18,2.05,47.28,0,3,0,0.0,0.555,0,True,High,Yes,quinone_A(370),Clean (0),C1=CC=C2C(=C1)C(=O)C3=C(C2=O)OC=C3
+Avicequinone C,10563004,C15H12O4,256.26,2.28,67.51,1,4,1,0.2,0.725,0,True,High,Yes,quinone_A(370),Clean (0),CC(C)(C1=CC2=C(O1)C(=O)C3=CC=CC=C3C2=O)O
+Remodelin,44442376,C15H14N4S,282.37,4.02,61.07,1,5,3,0.27,0.865,0,True,High,Yes,Clean (0),imine_1,C1CCC(=NNC2=NC(=CS2)C3=CC=C(C=C3)C#N)C1

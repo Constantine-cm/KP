@@ -1,0 +1,324 @@
+{
+  "best_model": "Random Forest",
+  "split_mode": "Patient-Level Group Split (Anti-Data Leakage)",
+  "features": [
+    "NAT10",
+    "BYSL",
+    "WDR12",
+    "UTP14A",
+    "GTPBP4",
+    "DDX56",
+    "RBM28",
+    "NOP58",
+    "WDR43",
+    "HEATR1",
+    "EGFR",
+    "PIK3CA",
+    "JAK2"
+  ],
+  "hub_genes": [
+    "NAT10",
+    "BYSL",
+    "WDR12",
+    "UTP14A",
+    "GTPBP4",
+    "DDX56",
+    "RBM28",
+    "NOP58",
+    "WDR43",
+    "HEATR1"
+  ],
+  "ref_genes": [
+    "EGFR",
+    "PIK3CA",
+    "JAK2"
+  ],
+  "n_train": 156,
+  "n_test": 40,
+  "n_patients_total": 98,
+  "model_comparison": {
+    "Logistic Regression (L2)": {
+      "cv_roc_auc_mean": 0.99296875,
+      "cv_roc_auc_std": 0.014062499999999999,
+      "cv_f1_mean": 0.9797552836484984,
+      "test_roc_auc": 0.9874999999999999,
+      "test_pr_auc": 0.9867685144233131,
+      "test_accuracy": 0.925,
+      "test_f1": 0.9230769230769231,
+      "test_sensitivity": 0.9,
+      "test_specificity": 0.95,
+      "confusion_matrix": [
+        [
+          19,
+          1
+        ],
+        [
+          2,
+          18
+        ]
+      ]
+    },
+    "Random Forest": {
+      "cv_roc_auc_mean": 0.9953125,
+      "cv_roc_auc_std": 0.009375,
+      "cv_f1_mean": 0.9935483870967742,
+      "test_roc_auc": 0.9850000000000001,
+      "test_pr_auc": 0.984604012258811,
+      "test_accuracy": 0.925,
+      "test_f1": 0.9230769230769231,
+      "test_sensitivity": 0.9,
+      "test_specificity": 0.95,
+      "confusion_matrix": [
+        [
+          19,
+          1
+        ],
+        [
+          2,
+          18
+        ]
+      ]
+    },
+    "XGBoost": {
+      "cv_roc_auc_mean": 0.99453125,
+      "cv_roc_auc_std": 0.0109375,
+      "cv_f1_mean": 0.9866518353726363,
+      "test_roc_auc": 0.9750000000000001,
+      "test_pr_auc": 0.969595895375694,
+      "test_accuracy": 0.925,
+      "test_f1": 0.9230769230769231,
+      "test_sensitivity": 0.9,
+      "test_specificity": 0.95,
+      "confusion_matrix": [
+        [
+          19,
+          1
+        ],
+        [
+          2,
+          18
+        ]
+      ]
+    }
+  },
+  "healthy_mucosa_validation": {
+    "n_samples": 50,
+    "correctly_normal": 50,
+    "false_positives": 0,
+    "specificity": 1.0,
+    "mean_risk_prob": 0.012000000000000002,
+    "max_risk_prob": 0.10666666666666667
+  },
+  "feature_stats": {
+    "NAT10": {
+      "source": "GSE44076 Hub",
+      "min": 4.638,
+      "max": 8.074,
+      "median": 6.036,
+      "normal_mean": 5.558,
+      "tumor_mean": 6.785
+    },
+    "BYSL": {
+      "source": "GSE44076 Hub",
+      "min": 2.592,
+      "max": 4.239,
+      "median": 3.166,
+      "normal_mean": 2.906,
+      "tumor_mean": 3.445
+    },
+    "WDR12": {
+      "source": "GSE44076 Hub",
+      "min": 4.548,
+      "max": 7.08,
+      "median": 5.821,
+      "normal_mean": 5.459,
+      "tumor_mean": 6.34
+    },
+    "UTP14A": {
+      "source": "GSE44076 Hub",
+      "min": 4.014,
+      "max": 6.184,
+      "median": 4.545,
+      "normal_mean": 4.308,
+      "tumor_mean": 4.994
+    },
+    "GTPBP4": {
+      "source": "GSE44076 Hub",
+      "min": 4.448,
+      "max": 7.861,
+      "median": 6.23,
+      "normal_mean": 5.728,
+      "tumor_mean": 7.076
+    },
+    "DDX56": {
+      "source": "GSE44076 Hub",
+      "min": 6.318,
+      "max": 9.131,
+      "median": 7.425,
+      "normal_mean": 6.994,
+      "tumor_mean": 8.143
+    },
+    "RBM28": {
+      "source": "GSE44076 Hub",
+      "min": 3.683,
+      "max": 6.374,
+      "median": 4.6,
+      "normal_mean": 4.25,
+      "tumor_mean": 5.249
+    },
+    "NOP58": {
+      "source": "GSE44076 Hub",
+      "min": 5.581,
+      "max": 8.756,
+      "median": 7.546,
+      "normal_mean": 6.801,
+      "tumor_mean": 8.132
+    },
+    "WDR43": {
+      "source": "GSE44076 Hub",
+      "min": 3.627,
+      "max": 7.099,
+      "median": 5.238,
+      "normal_mean": 4.586,
+      "tumor_mean": 5.974
+    },
+    "HEATR1": {
+      "source": "GSE44076 Hub",
+      "min": 4.091,
+      "max": 5.774,
+      "median": 4.804,
+      "normal_mean": 4.621,
+      "tumor_mean": 5.05
+    },
+    "EGFR": {
+      "source": "Paper Ref (A. alba)",
+      "min": 3.405,
+      "max": 4.917,
+      "median": 4.174,
+      "normal_mean": 4.287,
+      "tumor_mean": 4.026
+    },
+    "PIK3CA": {
+      "source": "Paper Ref (A. alba)",
+      "min": 4.535,
+      "max": 7.163,
+      "median": 6.019,
+      "normal_mean": 6.077,
+      "tumor_mean": 5.991
+    },
+    "JAK2": {
+      "source": "Paper Ref (A. alba)",
+      "min": 3.531,
+      "max": 7.212,
+      "median": 5.114,
+      "normal_mean": 5.324,
+      "tumor_mean": 4.838
+    }
+  },
+  "shap_ranking": [
+    {
+      "Gene": "DDX56",
+      "Source": "GSE44076 Hub",
+      "Mean_Abs_SHAP": 0.11063299242424247,
+      "Normal_Mean": 6.993717346938775,
+      "Tumor_Mean": 8.143308163265306,
+      "Delta_Log2": 1.1495908163265316
+    },
+    {
+      "Gene": "BYSL",
+      "Source": "GSE44076 Hub",
+      "Mean_Abs_SHAP": 0.0977248484848485,
+      "Normal_Mean": 2.90648806122449,
+      "Tumor_Mean": 3.4449632653061233,
+      "Delta_Log2": 0.5384752040816334
+    },
+    {
+      "Gene": "NAT10",
+      "Source": "GSE44076 Hub",
+      "Mean_Abs_SHAP": 0.05284958333333332,
+      "Normal_Mean": 5.557851122448979,
+      "Tumor_Mean": 6.784701632653061,
+      "Delta_Log2": 1.2268505102040814
+    },
+    {
+      "Gene": "NOP58",
+      "Source": "GSE44076 Hub",
+      "Mean_Abs_SHAP": 0.051393787878787865,
+      "Normal_Mean": 6.801130612244898,
+      "Tumor_Mean": 8.131987244897958,
+      "Delta_Log2": 1.3308566326530604
+    },
+    {
+      "Gene": "WDR43",
+      "Source": "GSE44076 Hub",
+      "Mean_Abs_SHAP": 0.04855757575757576,
+      "Normal_Mean": 4.585824489795918,
+      "Tumor_Mean": 5.974465306122448,
+      "Delta_Log2": 1.3886408163265296
+    },
+    {
+      "Gene": "WDR12",
+      "Source": "GSE44076 Hub",
+      "Mean_Abs_SHAP": 0.037132310606060606,
+      "Normal_Mean": 5.458537959183674,
+      "Tumor_Mean": 6.339721734693877,
+      "Delta_Log2": 0.8811837755102037
+    },
+    {
+      "Gene": "UTP14A",
+      "Source": "GSE44076 Hub",
+      "Mean_Abs_SHAP": 0.027029242424242428,
+      "Normal_Mean": 4.308298469387755,
+      "Tumor_Mean": 4.9936826530612235,
+      "Delta_Log2": 0.6853841836734684
+    },
+    {
+      "Gene": "RBM28",
+      "Source": "GSE44076 Hub",
+      "Mean_Abs_SHAP": 0.025342878787878796,
+      "Normal_Mean": 4.249790306122449,
+      "Tumor_Mean": 5.249225,
+      "Delta_Log2": 0.9994346938775509
+    },
+    {
+      "Gene": "EGFR",
+      "Source": "Paper Ref (A. alba)",
+      "Mean_Abs_SHAP": 0.015114583333333365,
+      "Normal_Mean": 4.286973265306122,
+      "Tumor_Mean": 4.026401122448979,
+      "Delta_Log2": -0.2605721428571428
+    },
+    {
+      "Gene": "GTPBP4",
+      "Source": "GSE44076 Hub",
+      "Mean_Abs_SHAP": 0.013734772727272712,
+      "Normal_Mean": 5.72787612244898,
+      "Tumor_Mean": 7.075772040816325,
+      "Delta_Log2": 1.3478959183673451
+    },
+    {
+      "Gene": "HEATR1",
+      "Source": "GSE44076 Hub",
+      "Mean_Abs_SHAP": 0.0070681818181818025,
+      "Normal_Mean": 4.620669591836735,
+      "Tumor_Mean": 5.050363673469388,
+      "Delta_Log2": 0.4296940816326531
+    },
+    {
+      "Gene": "PIK3CA",
+      "Source": "Paper Ref (A. alba)",
+      "Mean_Abs_SHAP": 0.0037368560606060473,
+      "Normal_Mean": 6.076668877551021,
+      "Tumor_Mean": 5.991212755102041,
+      "Delta_Log2": -0.0854561224489796
+    },
+    {
+      "Gene": "JAK2",
+      "Source": "Paper Ref (A. alba)",
+      "Mean_Abs_SHAP": 0.0030054166666666784,
+      "Normal_Mean": 5.324483571428572,
+      "Tumor_Mean": 4.838301632653061,
+      "Delta_Log2": -0.48618193877551086
+    }
+  ]
+}
